@@ -1,16 +1,24 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management Docs
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+This folder centralizes OctoAcme's guidance for managing cross-functional projects from initial idea through delivery and continuous improvement.
 
-Hey AK-1996!
+## Project management processes overview
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+OctoAcme begins with initiation, validating the business need, measurable outcomes, stakeholders, initial risks, resource needs, and an agreed go/no-go decision. Approved work moves into planning, where teams turn the initiative into a prioritized backlog with estimates, acceptance criteria, a Definition of Done, dependencies, milestones, and a release plan.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+During execution, the Project Manager maintains schedules, risks, dependencies, decisions, and status reporting, while the Product Manager defines outcomes and prioritizes the backlog. Developers implement and test features, document changes, participate in design and code reviews, estimate work, and identify technical risks. QA/Testing validates quality and acceptance criteria, and stakeholders provide approvals and domain input.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/AK-1996/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
+Delivery is coordinated through daily standups, weekly delivery or PM–Product syncs, milestone demos, and regular stakeholder updates. Teams track work on a project board, maintain a risk register, keep a single source of truth for status, and escalate blockers from team-level triage through the Product Lead and sponsor levels. Quality is built into the workflow through unit and integration tests, CI linting and security scans, end-to-end smoke tests for critical flows, manual QA when needed, small pull requests, and at least one review before merge.
 
----
+Releases require acceptance criteria and CI checks to pass, with release notes, rollback plans, staging verification, post-deployment checks, and stakeholder announcements prepared. After a sprint, release, milestone, or incident, teams hold a retrospective, prioritize two or three improvement actions, assign owners and due dates, and track their impact. This lifecycle creates a consistent, transparent, data-informed approach to delivery and learning.
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+## Process documents
 
+- [Project Management Overview](octoacme-project-management-overview.md)
+- [Project Initiation Guide](octoacme-project-initiation.md)
+- [Project Planning](octoacme-project-planning.md)
+- [Execution and Tracking](octoacme-execution-and-tracking.md)
+- [Risk Management and Communication](octoacme-risks-and-communication.md)
+- [Release and Deployment Guide](octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](octoacme-roles-and-personas.md)
